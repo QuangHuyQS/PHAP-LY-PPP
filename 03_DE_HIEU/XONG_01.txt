@@ -1,0 +1,25 @@
+HOAN THANH BRIEF 01 - TRICH XUAT BO VAN BAN PPP SANG DANG DE HIEU
+
+1. Danh sach file da tao trong 03_DE_HIEU\:
+- 00_TONG_QUAN.md
+- LUAT_DE_HIEU.md
+- ND243_DE_HIEU.md
+- ND257_DE_HIEU.md
+- ND312_DE_HIEU.md
+- NQ16_DE_HIEU.md
+- 10_QUY_TRINH_DU_AN_PPP.md
+- 11_THAM_QUYEN.md
+- 12_THOI_HAN.md
+- 13_DU_AN_BT.md
+- 14_TAI_CHINH_THANH_TOAN.md
+- 15_CHUYEN_TIEP.md
+- 16_TU_DIEN.md
+- 99_CAU_HOI_MO.md
+- XONG_01.txt
+
+2. So dieu da phu cua tung van ban (tinh tren toan bo dieu quy pham chinh thuc trong than van ban / so heading trong file MD):
+- LUAT: 102/102 dieu chinh thuc (Dieu 1 - Dieu 101, gom Dieu 99a va cac dieu da bai bo) [so heading trong file MD: 105, chenh 3 heading nam trong chu thich Luat sua doi].
+- ND243: 82/82 dieu chinh thuc (Dieu 1 - Dieu 82) [so heading trong file MD: 88, chenh 6 heading nam trong Mau so 04 Phu luc I va chu thich].
+- ND257: 33/33 dieu chinh thuc (Dieu 1 - Dieu 33).
+- ND312: 45/45 dieu chinh thuc (Dieu 1 - Dieu 45) [so heading trong file MD: 49, chenh 4 heading Dieu 1-4 nam trong Mau so 08 Phu luc].
+- NQ16: 14/14 dieu chinh thuc (Dieu 1 - Dieu 14 + Phu luc I, II bi bai bo) + Dieu 2, Dieu 3 NQ 47/2026 [so heading trong file MD: 15, chenh 1 heading Dieu 3 NQ 47/2026 trong chu thich 8].
